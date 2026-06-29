@@ -1,0 +1,20 @@
+fastapi
+uvicorn
+langgraph
+langchain
+langchain-openai
+streamlit
+pydantic
+python-dotenv
+pandas
+plotly
+openai
+chromadb
+scikit-learn
+langsmith
+pytest
+
+# Optional upgrade for semantic matching once the KB grows large (100+ roles).
+# Requires internet access to download the model on first run.
+# Uncomment and set EMBEDDING_BACKEND=sentence-transformers in .env to use:
+# sentence-transformers
